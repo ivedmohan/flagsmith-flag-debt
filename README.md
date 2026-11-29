@@ -11,7 +11,9 @@ Point your coding agent at a repo and say "clean up our flag debt". The skill:
 
 It never enables, disables or deletes a flag. Archiving is the only write.
 
-Built for Track 04 of [Toggle Wars](https://www.wemakedevs.org/hackathons/flagsmith), the Flagsmith hackathon.
+Built for [Toggle Wars](https://www.wemakedevs.org/hackathons/flagsmith), the Flagsmith hackathon (Track 04 Agent Skills, Track 02 AI Agents).
+
+**Demo video (1:52):** https://youtu.be/ZOSP6w6tC3k. The run in it is a real Claude Code session, transcripts in `run/`, numbers in [RUN.md](RUN.md): 14 agent turns, 3,093 output tokens, two human approvals.
 
 ## Install
 
